@@ -1,0 +1,16 @@
+INTERNAL COMPLIANCE & LEGAL AUDIT SUMMARY
+Reviewed Entity: Northstar Cloud Platform Vendor Onboarding
+
+Company Name: Northstar Cloud Technologies LLC
+Address: 225 Liberty Street, Floor 18, New York, NY 10281
+Registration Number: REG-US-771045-NY
+License Details: SOC 2 Type II Certified (Cert #SOC2-2026-8841)
+Annual Revenue: $42,500,000
+Contract Cost: $210,000
+Effective Date: 2026-02-01
+SLA Uptime: 99.95%
+
+Audit Notes:
+- Legal entity suffix in draft onboarding packet lists LLC rather than Inc.
+- Billing address on W-9 reflects New York branch instead of San Francisco HQ.
+- Quoted enterprise tier ($210,000) exceeds initial procurement quote ($185,000).

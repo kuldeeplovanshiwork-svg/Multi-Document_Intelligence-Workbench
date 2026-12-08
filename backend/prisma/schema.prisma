@@ -1,0 +1,52 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum DocumentProcessingStatus {
+  PENDING
+  PROCESSED
+  FAILED
+}
+
+model Document {
+  id               String                   @id @default(cuid())
+  originalFilename String
+  safeFilename     String                   @unique
+  mimeType         String
+  sizeBytes        Int
+  extractedContent String
+  charCount        Int
+  wordCount        Int
+  processingStatus DocumentProcessingStatus @default(PENDING)
+  errorMessage     String?
+  uploadedAt       DateTime                 @default(now())
+  analysisLinks    AnalysisDocument[]
+}
+
+model Analysis {
+  id               String             @id @default(cuid())
+  instruction      String
+  summary          String
+  structuredResult String
+  provider         String
+  model            String
+  createdAt        DateTime           @default(now())
+  documents        AnalysisDocument[]
+}
+
+model AnalysisDocument {
+  analysisId String
+  documentId String
+  attachedAt DateTime @default(now())
+
+  analysis Analysis @relation(fields: [analysisId], references: [id], onDelete: Cascade)
+  document Document @relation(fields: [documentId], references: [id], onDelete: Cascade)
+
+  @@id([analysisId, documentId])
+  @@index([documentId])
+}

@@ -1,0 +1,10 @@
+VENDOR RISK & SECURITY REVIEW CHECKLIST
+Company Name: Northstar Cloud Technologies Inc.
+Annual Revenue: $42,500,000
+Expiry Date: 2027-01-15
+Security Rating: Low-Medium Risk
+
+Key Observations:
+- Financial health verified: $42,500,000 audited FY2025 annual revenue.
+- Encryption at rest (AES-256) and in transit (TLS 1.3) confirmed.
+- Pending items: EU data residency addendum and annual DR failover test report.
